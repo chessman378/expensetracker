@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#065f46,#10b981);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:800px;
+    background:#fff;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    color:#065f46;
+    margin-bottom:20px;
+}
+
+.summary{
+    margin-bottom:20px;
+}
+
+.card{
+    background:#f0fdf4;
+    border-left:6px solid #10b981;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:10px;
+}
+
+.card h3{
+    color:#065f46;
+    margin-bottom:5px;
+}
+
+.card p{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.income-expense{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+#income{
+    color:#16a34a;
+}
+
+#expense{
+    color:#dc2626;
+}
+
+#balance{
+    color:#059669;
+}
+
+.form-container{
+    display:grid;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+input,
+select{
+    padding:12px;
+    border:2px solid #d1d5db;
+    border-radius:10px;
+    outline:none;
+}
+
+input:focus,
+select:focus{
+    border-color:#10b981;
+}
+
+#addBtn{
+    background:#10b981;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+#addBtn:hover{
+    background:#059669;
+}
+
+.history h2{
+    color:#065f46;
+    margin-bottom:10px;
+}
+
+#transactionList{
+    list-style:none;
+}
+
+#transactionList li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px;
+    margin-bottom:10px;
+    background:#f9fafb;
+    border-radius:10px;
+    border-left:5px solid #10b981;
+}
+
+#transactionList button{
+    background:#dc2626;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#transactionList button:hover{
+    background:#b91c1c;
+}
